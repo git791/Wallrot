@@ -6,6 +6,20 @@ Wallrot reads printed posters and notices, checks each claim against official so
 
 ---
 
+## Demo
+
+![Wallrot walkthrough](assets/demo.gif)
+
+| Interactive 3D Wall | Review Wall (Sorted Outdated First) |
+| --- | --- |
+| ![Interactive 3D Wall](assets/landing.png) | ![Review Wall](assets/review.png) |
+
+| Side-by-Side Official Quote | Persistent Notice Register |
+| --- | --- |
+| ![Side-by-Side Official Quote](assets/finding.png) | ![Persistent Notice Register](assets/register.png) |
+
+---
+
 ## The Problem
 
 Printed notices outlive the facts on them. First-aid steps, crisis helpline numbers, workplace rules, and government form editions change, while the poster on the wall keeps stating old advice. Nobody is assigned to re-read every corridor noticeboard, and even careful staff rarely notice when a poster goes stale.
