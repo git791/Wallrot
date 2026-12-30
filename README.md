@@ -2,6 +2,8 @@
 
 **Film a wall. Every notice is checked against current official sources.**
 
+Live demo: https://wallrot.onrender.com/
+
 Wallrot reads printed posters and notices, checks each claim against official sources for your country, shows the exact proof, and helps you replace what is outdated. When it cannot prove something, it marks it **unverifiable**.
 
 ---
