@@ -1,0 +1,30 @@
+{
+  "US": {
+    "first_aid": ["heart.org", "redcross.org", "cdc.gov"],
+    "helpline": ["samhsa.gov", "hhs.gov", "988lifeline.org", "cdc.gov"],
+    "legal_notice": ["dol.gov", "osha.gov", "eeoc.gov"],
+    "form_edition": ["uscis.gov", "irs.gov"],
+    "other": ["usa.gov"]
+  },
+  "AU": {
+    "first_aid": ["anzcor.org", "healthdirect.gov.au", "stjohn.org.au", "redcross.org.au"],
+    "helpline": ["healthdirect.gov.au", "health.gov.au", "lifeline.org.au"],
+    "legal_notice": ["fairwork.gov.au", "safeworkaustralia.gov.au"],
+    "form_edition": ["servicesaustralia.gov.au", "ato.gov.au"],
+    "other": ["australia.gov.au"]
+  },
+  "GB": {
+    "first_aid": ["resus.org.uk", "nhs.uk", "sja.org.uk"],
+    "helpline": ["nhs.uk", "gov.uk", "samaritans.org"],
+    "legal_notice": ["hse.gov.uk", "gov.uk"],
+    "form_edition": ["gov.uk"],
+    "other": ["gov.uk"]
+  },
+  "IN": {
+    "first_aid": ["mohfw.gov.in", "indianredcross.org", "nhm.gov.in"],
+    "helpline": ["mohfw.gov.in", "wcd.gov.in", "112.gov.in", "ncpcr.gov.in"],
+    "legal_notice": ["labour.gov.in", "dgfasli.gov.in"],
+    "form_edition": ["india.gov.in"],
+    "other": ["india.gov.in"]
+  }
+}

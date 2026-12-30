@@ -1,0 +1,31 @@
+:root {
+  --paper: #FBF7F0;  --card: #FFFFFF;  --linen: #F1E9DC;
+  --ink: #12283A;    --ink-soft: #4A5B68;
+  --red-pencil: #A63D22;  --moss: #2F6B4F;  --ochre: #7D5200;  --slate: #59616B;
+  --highlight: #FFDFA8;   --sky: #CFE3F7;
+
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --step--1: clamp(.83rem, .8rem + .15vw, .9rem);
+  --step-0:  clamp(1rem, .95rem + .25vw, 1.125rem);
+  --step-2:  clamp(1.45rem, 1.3rem + .75vw, 1.95rem);
+  --step-4:  clamp(2.3rem, 1.7rem + 3vw, 4.4rem);
+
+  --radius: 6px;
+  --shadow-pinned: 0 1px 2px rgb(18 40 58 / .10), 0 10px 24px -12px rgb(18 40 58 / .28);
+  --ease-paper: cubic-bezier(.22, .9, .3, 1);
+  --t-tap: 120ms;  --t-move: 320ms;  --t-story: 700ms;
+}
+
+body { background: var(--paper); color: var(--ink); font: var(--step-0)/1.6 var(--font-body); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

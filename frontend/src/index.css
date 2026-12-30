@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "../tokens.css";
+
+@layer base {
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    background-image: radial-gradient(rgb(18 40 58 / 0.03) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+}
+
+.pin-card {
+  background: var(--card);
+  border: 1px solid rgb(18 40 58 / 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pinned);
+  transition: transform var(--t-tap) var(--ease-paper), box-shadow var(--t-tap) var(--ease-paper);
+}
+
+.pin-card:hover {
+  transform: translateY(-2px);
+}
+
+.evidence-highlight {
+  background-image: linear-gradient(transparent 10%, var(--highlight) 10%, var(--highlight) 92%, transparent 92%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  animation: sweep-highlight var(--t-story) var(--ease-paper) forwards;
+}
+
+@keyframes sweep-highlight {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+
+.stamp-filed {
+  animation: stamp-land var(--t-move) var(--ease-paper) forwards;
+}
+
+@keyframes stamp-land {
+  from { opacity: 0; transform: scale(1.28) rotate(-8deg); }
+  to { opacity: 1; transform: scale(1) rotate(-4deg); }
+}

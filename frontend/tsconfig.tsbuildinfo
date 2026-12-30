@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/capture.tsx","./src/components/findingdetail.tsx","./src/components/landing.tsx","./src/components/register.tsx","./src/components/reviewwall.tsx","./src/components/scanning.tsx","./src/components/statusbadge.tsx","./hero.tsx"],"version":"5.9.3"}
